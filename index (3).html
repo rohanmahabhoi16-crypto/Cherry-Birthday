@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ff4f91">
+<title>Happy Birthday Cherry 💗</title>
+<style>
+:root{--pink:#ff4f91;--deep:#c2185b;--light:#fff0f6;--ink:#55223b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:linear-gradient(145deg,#ffb5d2,#ff6fa7 48%,#d9367b);overflow-x:hidden}
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.heart{position:absolute;bottom:-50px;color:rgba(255,255,255,.55);font-size:clamp(18px,4vw,34px);animation:floatUp linear infinite}
+@keyframes floatUp{to{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+.wrap{position:relative;z-index:1;width:min(100% - 28px,650px);margin:auto;padding:24px 0 48px}
+.top{text-align:center;color:#fff;margin:8px 0 18px;text-shadow:0 2px 10px #a51d58}
+.tag{font-size:.76rem;letter-spacing:.18em;font-weight:800;opacity:.95}
+h1{font-size:clamp(2.2rem,9vw,4.1rem);line-height:1.02;margin:12px 0 8px;color:white}
+.sub{color:#fff;font-weight:600}
+.card{background:rgba(255,255,255,.94);border:1px solid rgba(255,255,255,.8);border-radius:28px;padding:clamp(20px,5vw,34px);box-shadow:0 18px 55px rgba(111,13,57,.22);backdrop-filter:blur(8px);margin:16px 0}
+.screen{display:none;animation:appear .45s ease}
+.screen.active{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.emoji{font-size:3rem;text-align:center;margin:0 0 8px}
+h2{text-align:center;color:var(--deep);font-size:clamp(1.45rem,5vw,2rem);margin:8px 0 14px}
+p{font-size:1.04rem;line-height:1.65;text-align:center;margin:10px 0}
+.note{background:#fff0f6;border:1px dashed #ff8ab5;border-radius:18px;padding:15px;margin:16px 0}
+.btnrow{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+button{border:0;border-radius:999px;padding:13px 22px;font-size:1rem;font-weight:800;cursor:pointer;background:linear-gradient(135deg,#ff4f91,#d72b78);color:white;box-shadow:0 7px 18px rgba(194,24,91,.22);min-height:48px}
+button.secondary{background:#ffe1ed;color:#a51d58;box-shadow:none;border:1px solid #ffc0d7}
+button:focus-visible{outline:3px solid #7b1744;outline-offset:3px}
+.pill{display:inline-block;background:#ffe1ed;color:#a51d58;border-radius:999px;padding:7px 12px;font-size:.83rem;font-weight:800}
+.list{display:grid;gap:10px;margin:18px 0}
+.roast{background:#fff4f8;border-radius:16px;padding:12px 14px;text-align:center;font-weight:700}
+.big{font-size:clamp(1.25rem,5vw,1.8rem);font-weight:900;color:#c2185b}
+.footer{text-align:center;color:#fff;font-size:.85rem;margin-top:20px;text-shadow:0 1px 5px #9c1b50}
+.progress{height:6px;background:rgba(255,255,255,.35);border-radius:99px;overflow:hidden;margin:12px 0 18px}
+.bar{height:100%;width:20%;background:#fff;border-radius:99px;transition:width .3s}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:5}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts" aria-hidden="true"></div><canvas id="confetti"></canvas>
+<main class="wrap">
+  <header class="top">
+    <div class="tag">A LITTLE SURPRISE • MADE WITH LOVE</div>
+    <h1>Happy Birthday<br>Cherry 💗</h1>
+    <div class="sub">Meri pyaari behen ke naam ek chhota sa surprise</div>
+  </header>
+  <div class="progress" aria-label="Surprise progress"><div class="bar" id="bar"></div></div>
+  <section class="card">
+    <article class="screen active" data-step="0">
+      <div class="emoji">🎁💝</div><span class="pill">SURPRISE UNLOCKED?</span>
+      <h2>Oye Cherry! Ready ho? 😏</h2>
+      <p>Aaj tumhara special day hai… isliye tumhare liye ek chhota sa page banaya hai.</p>
+      <div class="note"><p><b>Warning:</b> Is page mein thodi tareef, thodi beizzati aur bahut saara pyaar hai. 😂</p></div>
+      <div class="btnrow"><button onclick="go(1)">Chalo, kholo! 💗</button></div>
+    </article>
+    <article class="screen" data-step="1">
+      <div class="emoji">😂👑</div><h2>Cherry ki official report</h2>
+      <p>Family ki sabse special… aur kabhi-kabhi sabse dramatic member!</p>
+      <div class="list">
+        <div class="roast">👑 Nakhron ki Maharani</div>
+        <div class="roast">🎭 Drama department ki HOD</div>
+        <div class="roast">📸 Selfie lene mein world champion</div>
+        <div class="roast">😤 Gussa fast, maan jaana… thoda late!</div>
+      </div>
+      <p><b>Disclaimer:</b> Ye report sirf birthday ke din valid hai. Kal se phir tum hi boss. 🤣</p>
+      <div class="btnrow"><button class="secondary" onclick="go(0)">← Back</button><button onclick="go(2)">Aur dikhao 😎</button></div>
+    </article>
+    <article class="screen" data-step="2">
+      <div class="emoji">🫶🌷</div><h2>Ab thodi serious baat…</h2>
+      <p>Jokes apart, Cherry, tum hamare ghar ki khushi ho. Tumhari hasi se ghar aur bhi lively lagta hai.</p>
+      <div class="note"><p>Chahe kitni bhi nok-jhok ho, tum hamesha meri pyaari behen rahogi. Tumhare liye dil se dua hai ki tumhari life khushiyon, achhe logon aur beautiful moments se bhari rahe. 💕</p></div>
+      <div class="btnrow"><button class="secondary" onclick="go(1)">← Back</button><button onclick="go(3)">Last surprise 🎀</button></div>
+    </article>
+    <article class="screen" data-step="3">
+      <div class="emoji">🎂✨</div><h2>One last thing, Cherry…</h2>
+      <p class="big">Happy Birthday Cherry!</p>
+      <p>Hamesha khush raho, apne sapne poore karo, aur haan… thode nakhre kam karna. (Bas thode se! 😂)</p>
+      <div class="note"><p><b>Lots of love,</b><br>Tumhara sibling ❤️</p></div>
+      <div class="btnrow"><button onclick="celebrate()">Tap for a birthday blast 🎉</button><button class="secondary" onclick="go(0)">Replay ↻</button></div>
+    </article>
+  </section>
+  <div class="footer">Made with 💗 just for Cherry</div>
+</main>
+<script>
+const hearts=document.getElementById('hearts');
+for(let i=0;i<22;i++){const h=document.createElement('span');h.className='heart';h.textContent=['♥','♡','💗'][i%3];h.style.left=(Math.random()*100)+'%';h.style.animationDuration=(8+Math.random()*10)+'s';h.style.animationDelay=(-Math.random()*15)+'s';h.style.opacity=.25+Math.random()*.5;hearts.appendChild(h)}
+let current=0;const screens=[...document.querySelectorAll('.screen')];
+function go(n){current=n;screens.forEach((s,i)=>s.classList.toggle('active',i===n));document.getElementById('bar').style.width=((n+1)/screens.length*100)+'%';window.scrollTo({top:0,behavior:'smooth'})}
+function celebrate(){
+ const c=document.getElementById('confetti'),ctx=c.getContext('2d');c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devicePixelRatio;ctx.scale(devicePixelRatio,devicePixelRatio);
+ const bits=Array.from({length:150},()=>({x:innerWidth/2,y:innerHeight*.55,vx:(Math.random()-.5)*9,vy:-Math.random()*10-3,s:3+Math.random()*5,a:1,rot:Math.random()*6}));
+ let frame=0;function draw(){ctx.clearRect(0,0,innerWidth,innerHeight);bits.forEach(b=>{b.x+=b.vx;b.y+=b.vy;b.vy+=.18;b.a-=.006;ctx.save();ctx.globalAlpha=Math.max(0,b.a);ctx.translate(b.x,b.y);ctx.rotate(b.rot+=.08);ctx.fillStyle=['#ff2f83','#ffd166','#fff','#a855f7'][Math.floor(Math.random()*4)];ctx.fillRect(-b.s/2,-b.s/2,b.s,b.s*1.7);ctx.restore()});if(++frame<150)requestAnimationFrame(draw);else ctx.clearRect(0,0,innerWidth,innerHeight)}draw();
+}
+</script>
+</body></html>
